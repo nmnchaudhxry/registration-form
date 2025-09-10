@@ -1,0 +1,210 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+/* Top and Bottom Titles */
+.form-title {
+  background: #fff;
+  color: #5c67f2;
+  font-weight: 600;
+  font-size: 18px;
+  text-align: center;
+  padding: 40px;
+  width: 830px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.form-title.bottom {
+  margin-top: 20px;
+  color: #1abc9c;
+}
+
+/* Form Container */
+.form-container {
+  width: 830px;
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  border-radius: 8px;
+  /* padding: 20px; */
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Form Header */
+.form-header {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Inside Form */
+.form-inside {
+  background: linear-gradient(70deg, #fff, #f5e4ee);
+  /* background: #f5e4ee; */
+  /* background: #fff; */
+  border-radius: 2px;
+  padding: 20px;
+  color: #333;
+}
+
+/* Rows */
+.row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+/* Input Groups */
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group.full-width {
+  flex: 100%;
+}
+
+#unique1 {
+  display: grid;
+  grid-column: 3;
+  grid-row: 2;
+}
+
+label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+input,
+select,
+textarea {
+  resize: none;
+  padding: 10px;
+  border: 1px solid #ccc;
+  /* border-radius: 6px; */
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #7873f5;
+  box-shadow: 0 0 5px rgba(120, 115, 245, 0.5);
+}
+
+/* Options (radio, checkbox) */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 70px;
+  margin-top: 5px;
+}
+
+#unique {
+  margin-top: 10px;
+  display: grid;
+  column-gap: 220px;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 20px;
+}
+
+.options label {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Qualification Table */
+table {
+  border: 1px solid #ddd;
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table tbody td input {
+  width: 100px; /* adjust width */
+  padding: 6px;
+  font-size: 13px; /* smaller text */
+  height: 30px;
+}
+
+table th,
+table td {
+  border: none;
+  padding: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+table thead th {
+  border-bottom: 1px solid #ddd;
+  color: rgb(162, 162, 162);
+}
+
+table tbody td{
+  border-bottom: 1px solid #ddd;
+}
+
+table th {
+  background: #f2f2f2;
+  font-weight: 600;
+}
+
+/* Buttons */
+.form-button {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: grab;
+  transition: 0.3s;
+}
+
+button.reset {
+  background: #f0f0f0;
+  color: #333;
+}
+
+button.reset:hover {
+  background: #ddd;
+}
+
+button.submit {
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  color: #fff;
+}
+
+button.submit:hover {
+  opacity: 0.9;
+}

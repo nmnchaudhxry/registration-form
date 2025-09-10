@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Upper Part -->
+    <div class="form-title">Modern Registration Form</div>
+
+    <!-- Mid Part -->
+     <div class="form-container">
+        <h2 class="form-header">Student Registration Form</h2>
+        <div class="form-inside">
+            <form>
+                <!-- Name -->
+                 <div class="row"> 
+                    <div class="input-group">
+                        <label>First Name</label>
+                        <input type="text" placeholder="Enter First Name">
+                    </div>
+                    <div class="input-group">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Enter Last Name">
+                    </div>
+                 </div>
+
+                 <!-- Date Of Birth -->
+                 <div class="row">
+                    <div class="input-group">
+                        <label>Date of Birth</label>
+                        <select>
+                            <option>DAY</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5</option>
+                            <option>6</option>
+                            <option>7</option>
+                            <option>8</option>
+                            <option>9</option>
+                            <option>10</option>
+                            <option>11</option>
+                            <option>12</option>
+                            <option>13</option>
+                            <option>14</option>
+                            <option>15</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>&nbsp;</label>
+                        <select>
+                           <option>MONTH</option>
+                           <option>January</option>
+                           <option>Febury</option>
+                           <option>March</option>
+                           <option>April</option>
+                           <option>May</option>
+                           <option>June</option>
+                           <option>July</option>
+                           <option>August</option>
+                           <option>September</option>
+                           <option>October</option>
+                           <option>November</option>
+                           <option>December</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>&nbsp;</label>
+                        <select>
+                            <option>YEAR</option>
+                            <option>2009</option>
+                            <option>2008</option>
+                            <option>2007</option>
+                            <option>2006</option>
+                            <option>2005</option>
+                            <option>2004</option>
+                            <option>2003</option>
+                            <option>2002</option>
+                            <option>2001</option>
+                            <option>2000</option>
+                            <option>1999</option>
+                            <option>1998</option>
+                            <option>1997</option>
+                        </select>
+                    </div>
+                 </div>
+
+                 <!-- Email and Mobile -->
+                 <div class="row">
+                    <div class="input-group">
+                        <label>Email ID</label>
+                        <input type="email" placeholder="Enter Email Address" required />
+                    </div>
+                    <div class="input-group">
+                        <label>Mobile Number</label>
+                        <input type="number" placeholder="Enter 10-digit mobile number" required>
+                    </div>
+                 </div>
+
+                 <!-- Gender -->
+                  <div class="row">
+                    <div class="input-group">
+                        <label>Gender</label>
+                        <div class="options">
+                            <label>
+                                <input type="radio" name="gender">
+                                Male
+                            </label>
+                            <label>
+                                <input type="radio" name="gender">
+                                Female
+                            </label>
+                        </div>
+                    </div>
+                  </div>
+
+                  <!-- Address -->
+                   <div class="row">
+                    <div class="input-group full-width addresss">
+                        <label>Address</label>
+                        <!-- <input type="text" placeholder="Enter your full address" required> -->
+                        <textarea id="address" rows="4" placeholder="Enter your full address" required></textarea>
+                    </div>
+                   </div>
+
+                   <!-- City Pincode State -->
+                    <div class="row">
+                        <div class="input-group">
+                            <label>City</label>
+                            <input type="text" placeholder="Enter City">
+                        </div>
+                        <div class="input-group">
+                            <label>PIN Code</label>
+                            <input type="text" placeholder="Enter 6-digit PIN code">
+                        </div>
+                        <div class="input-group">
+                            <label>State</label>
+                            <input type="text" placeholder="Enter State">
+                        </div>
+                    </div>
+
+                   <!-- Country -->
+                    <div class="row">
+                        <div class="input-group full-width">
+                            <label>Country</label>
+                            <select>
+                                <option>Select Country</option>
+                                <option>India</option>
+                                <option>USA</option>
+                                <option>China</option>
+                                <option>Russia</option>
+                                <option>Nepal</option>
+                                <option>England</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Hobbies -->
+                     <div class="row">
+                        <div class="input-group full-width" id="unique1">
+                            <label>Hobbies</label>
+                            <div class="options" id="unique">
+                                <label>
+                                    <input type="checkbox">
+                                    Drawing
+                                </label>
+                                <label>
+                                    <input type="checkbox">
+                                    Singing
+                                </label>
+                                <label>
+                                    <input type="checkbox">
+                                    Dancing
+                                </label>
+                                <label>
+                                    <input type="checkbox">
+                                    Sketching
+                                </label>
+                                <label>
+                                    <input type="checkbox">
+                                    Others
+                                </label>
+                            </div>
+                        </div>
+                     </div>
+
+                     <!-- Qualification -->
+                      <div class="row">
+                       <div class="input-group full-width">
+                        <label>Qualification</label>
+                        <table>
+                            <thead>
+                                 <tr>
+                                    <th>S.No.</th>
+                                    <th>Examination</th>
+                                    <th>Board</th>
+                                    <th>Percentage</th>
+                                    <th>Year of Passing</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>Class X</td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>2</td>
+                                    <td>Class XII</td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>3</td>
+                                    <td>Graduation</td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>4</td>
+                                    <td>Masters</td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                    <td>
+                                        <input type="text" required>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                       </div>
+                      </div>
+
+                     <!-- Courses -->
+                      <div class="row">
+                        <div class="input-group full-width">
+                            <label>Courses Applied For</label>
+                            <div class="options">
+                                <label>
+                                    <input type="radio">
+                                    BCA
+                                </label>
+                                <label>
+                                    <input type="radio">
+                                    B.Com
+                                </label>
+                                <label>
+                                    <input type="radio">
+                                    B.Sc
+                                </label>
+                                <label>
+                                    <input type="radio">
+                                    B.A
+                                </label>
+                            </div>
+                        </div>
+                      </div>
+
+                      <!-- Buttons -->
+                       <div class="form-button">
+                        <button type="reset" class="reset">Reset</button>
+                        <button type="submit" class="submit">Submit</button>
+                       </div>
+
+            </form>
+        </div>
+     </div>
+
+     <div class="form-title bottom">Professional Registration Form</div>
+
+</body>
+</html>
